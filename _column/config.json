@@ -851,6 +851,18 @@
     "name": "의뢰처 유튜브 채널 권한 받기",
     "keyword": "{city} 유튜브 채널 권한",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-schedule",
+    "name": "행사 영상 예약 게시",
+    "keyword": "{city} 행사 영상 예약 게시",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-retention",
+    "name": "행사 영상 시청 지속 시간 보기",
+    "keyword": "{city} 행사 영상 시청 지속 시간",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
