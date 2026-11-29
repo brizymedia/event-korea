@@ -863,6 +863,18 @@
     "name": "행사 영상 시청 지속 시간 보기",
     "keyword": "{city} 행사 영상 시청 지속 시간",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-cards",
+    "name": "행사 영상 정보 카드",
+    "keyword": "{city} 행사 영상 정보 카드",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-hashtags",
+    "name": "행사 영상 해시태그",
+    "keyword": "{city} 행사 영상 해시태그",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
