@@ -875,6 +875,18 @@
     "name": "행사 영상 해시태그",
     "keyword": "{city} 행사 영상 해시태그",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-blur",
+    "name": "행사 영상 얼굴 흐리게 처리",
+    "keyword": "{city} 행사 영상 흐리게 처리",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-trim",
+    "name": "행사 영상 자르기",
+    "keyword": "{city} 행사 영상 자르기",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
