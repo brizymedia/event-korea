@@ -887,6 +887,18 @@
     "name": "행사 영상 자르기",
     "keyword": "{city} 행사 영상 자르기",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-clips",
+    "name": "행사 영상 클립",
+    "keyword": "{city} 행사 영상 클립",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-audio-library",
+    "name": "행사 영상 오디오 보관함",
+    "keyword": "{city} 행사 영상 배경음악",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
