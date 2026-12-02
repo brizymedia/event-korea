@@ -899,6 +899,18 @@
     "name": "행사 영상 오디오 보관함",
     "keyword": "{city} 행사 영상 배경음악",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-embed",
+    "name": "행사 영상 홈페이지 퍼가기",
+    "keyword": "{city} 행사 영상 퍼가기",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-download",
+    "name": "행사 영상 원본 다운로드",
+    "keyword": "{city} 행사 영상 다운로드",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
