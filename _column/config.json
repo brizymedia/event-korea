@@ -911,6 +911,18 @@
     "name": "행사 영상 원본 다운로드",
     "keyword": "{city} 행사 영상 다운로드",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-live-chat-moderation",
+    "name": "행사 라이브 채팅 관리",
+    "keyword": "{city} 행사 라이브 채팅 관리",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-youtube-posts",
+    "name": "행사 유튜브 게시물",
+    "keyword": "{city} 행사 유튜브 게시물",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
