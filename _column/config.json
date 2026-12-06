@@ -923,6 +923,18 @@
     "name": "행사 유튜브 게시물",
     "keyword": "{city} 행사 유튜브 게시물",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-title-description",
+    "name": "행사 영상 제목·설명 작성",
+    "keyword": "{city} 행사 영상 제목 설명",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-translated-title",
+    "name": "행사 영상 제목 번역",
+    "keyword": "{city} 행사 영상 제목 번역",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
