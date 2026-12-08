@@ -935,6 +935,18 @@
     "name": "행사 영상 제목 번역",
     "keyword": "{city} 행사 영상 제목 번역",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-livestream-latency",
+    "name": "행사 라이브 지연 시간",
+    "keyword": "{city} 행사 생중계 지연 시간",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-livestream-encoder",
+    "name": "행사 라이브 인코더 스트림 키",
+    "keyword": "{city} 행사 생중계 인코더",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
