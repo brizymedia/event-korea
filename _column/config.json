@@ -947,6 +947,18 @@
     "name": "행사 라이브 인코더 스트림 키",
     "keyword": "{city} 행사 생중계 인코더",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-bulk-edit",
+    "name": "행사 영상 일괄 수정",
+    "keyword": "{city} 행사 영상 일괄 수정",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-auto-captions",
+    "name": "행사 영상 자동 자막",
+    "keyword": "{city} 행사 영상 자동 자막",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
