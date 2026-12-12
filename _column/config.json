@@ -959,6 +959,18 @@
     "name": "행사 영상 자동 자막",
     "keyword": "{city} 행사 영상 자동 자막",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-made-for-kids",
+    "name": "행사 영상 아동용 설정",
+    "keyword": "{city} 행사 영상 아동용 설정",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-age-restriction",
+    "name": "행사 영상 연령 제한",
+    "keyword": "{city} 행사 영상 연령 제한",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
