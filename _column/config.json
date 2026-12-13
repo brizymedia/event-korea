@@ -971,6 +971,18 @@
     "name": "행사 영상 연령 제한",
     "keyword": "{city} 행사 영상 연령 제한",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-delete-replace",
+    "name": "행사 영상 삭제·교체",
+    "keyword": "{city} 행사 영상 삭제",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-channel-handle",
+    "name": "행사 채널 핸들",
+    "keyword": "{city} 행사 유튜브 핸들",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
