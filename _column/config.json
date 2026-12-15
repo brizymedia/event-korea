@@ -995,6 +995,18 @@
     "name": "행사 영상 파일 형식",
     "keyword": "{city} 행사 영상 파일 형식",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-share-timestamp",
+    "name": "행사 영상 공유·시작 시간",
+    "keyword": "{city} 행사 영상 공유",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-comment-settings",
+    "name": "행사 영상 댓글 설정",
+    "keyword": "{city} 행사 영상 댓글 설정",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
