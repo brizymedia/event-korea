@@ -1007,6 +1007,18 @@
     "name": "행사 영상 댓글 설정",
     "keyword": "{city} 행사 영상 댓글 설정",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-comment-heart-recommend",
+    "name": "행사 영상 댓글 하트 추천",
+    "keyword": "{city} 행사 영상 댓글 하트",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-channel-profile",
+    "name": "행사 채널 프로필 관리",
+    "keyword": "{city} 행사 유튜브 채널 프로필",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
