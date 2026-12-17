@@ -1019,6 +1019,18 @@
     "name": "행사 채널 프로필 관리",
     "keyword": "{city} 행사 유튜브 채널 프로필",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-channel-banner",
+    "name": "행사 채널 배너·프로필 사진",
+    "keyword": "{city} 행사 유튜브 배너",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-watermark",
+    "name": "행사 영상 워터마크",
+    "keyword": "{city} 행사 영상 워터마크",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
