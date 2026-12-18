@@ -276,7 +276,7 @@ img{max-width:100%;height:auto;display:block}
 .close-box .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .big-tel{font-family:var(--display);font-weight:900;font-size:clamp(28px,5vw,52px);letter-spacing:-.01em;margin-top:22px}
 .big-tel a{text-decoration:none}
-/* ═══ 만든 것들 — 살아 있는 이벤트인 사이트들, 휴대폰 화면 두 줄이 서로 반대로 흐른다 (지금 15곳)
+/* ═══ 만든 것들 — 살아 있는 이벤트인 사이트들, 휴대폰 화면 두 줄이 서로 반대로 흐른다 (지금 16곳)
    한 화면에 --n 장만 보이게: 카드 폭 = (줄 폭 − 틈 × (n−1)) ÷ n. 컴퓨터 6 · 태블릿 4 · 폰 3 ═══ */
 .works{padding:clamp(56px,9vh,110px) 0 0}
 .pmarq-wrap{--n:6;--gap:24px;--cw:calc((min(100vw,1320px) - (var(--n) - 1)*var(--gap))/var(--n));max-width:1320px;margin:6px auto 0;overflow:hidden;container-type:inline-size;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
@@ -612,7 +612,7 @@ footer .sis a{text-decoration:none;border-bottom:1px solid var(--line2)}
     <div class="sec-head">
       <span class="n">ENCORE · WORKS</span>
       <h2>말로만 하지 않습니다.<br>이벤트인의 홈페이지, 여기서 홍보해 드립니다.</h2>
-      <p>전부 지금 살아 있는 사이트의 휴대폰 첫 화면 그대로입니다. 밀어서 넘겨 보고, 마음에 드는 곳은 눌러서 직접 열어 보세요. 지금 15곳.</p>
+      <p>전부 지금 살아 있는 사이트의 휴대폰 첫 화면 그대로입니다. 밀어서 넘겨 보고, 마음에 드는 곳은 눌러서 직접 열어 보세요. 지금 16곳.</p>
     </div>
   </div>
   <div class="pmarq-wrap"><div class="pmarq a" id="pmarqA"></div></div>
@@ -826,7 +826,7 @@ footer .sis a{text-decoration:none;border-bottom:1px solid var(--line2)}
   cks.forEach(function(c){ c.addEventListener("change",ck); }); ck();
   window.__ek={render:render, fallback:fallback};
 
-  /* ── 만든 것들 — 휴대폰 화면 두 줄 (지금 15곳, 늘어나면 이 배열에 한 줄만 추가) ── */
+  /* ── 만든 것들 — 휴대폰 화면 두 줄 (지금 16곳, 늘어나면 이 배열에 한 줄만 추가) ── */
   var WORKS=[
     ['goodfriend','굿프랜드유아체육연구소 & 이벤트','유아체육 · 이벤트','cyan','https://brizymedia.github.io/goodfriend-event/'],
     ['keungil','큰길이벤트기획','행사기획 · 장비','amber','https://xn--wk0bn7yi8h24iszc.com/'],
@@ -842,7 +842,8 @@ footer .sis a{text-decoration:none;border-bottom:1px solid var(--line2)}
     ['baro-event','바로기획','행사대행','magenta','https://brizymedia.github.io/baro-event/'],
     ['healing-ent','힐링엔터테인먼트','기업행사 · 전문 MC','amber','https://brizymedia.github.io/healing-ent/'],
     ['yegrina','한국체대 예그리나','유아체육 · 운동회','cyan','https://brizymedia.github.io/yegrina/'],
-    ['haengsaon','행사ON','행사대행 · 렌탈','magenta','https://brizymedia.github.io/haengsaon/']
+    ['haengsaon','행사ON','행사대행 · 렌탈','magenta','https://brizymedia.github.io/haengsaon/'],
+    ['eventus','이벤투스 Eventoos','영어행사 · 영어 MC','amber','https://www.englishevent.co.kr/']
   ];
   (function(){
     var escW=function(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); };
