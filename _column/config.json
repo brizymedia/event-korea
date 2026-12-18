@@ -1031,6 +1031,18 @@
     "name": "행사 영상 워터마크",
     "keyword": "{city} 행사 영상 워터마크",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-ab-test",
+    "name": "행사 영상 제목·썸네일 A/B 테스트",
+    "keyword": "{city} 행사 영상 썸네일 테스트",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-google-business-event-post",
+    "name": "행사 홍보 구글 이벤트 게시물",
+    "keyword": "{city} 행사 구글 이벤트 게시물",
+    "angle": "Google 비즈니스 프로필 공식"
    }
   ]
  }
