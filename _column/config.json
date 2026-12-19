@@ -1043,6 +1043,18 @@
     "name": "행사 홍보 구글 이벤트 게시물",
     "keyword": "{city} 행사 구글 이벤트 게시물",
     "angle": "Google 비즈니스 프로필 공식"
+   },
+   {
+    "id": "event-livestream-archive",
+    "name": "행사 라이브 다시보기 보관",
+    "keyword": "{city} 행사 라이브 다시보기",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-livestream-requirements",
+    "name": "행사 라이브 시작 조건",
+    "keyword": "{city} 행사 라이브 스트리밍 조건",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
