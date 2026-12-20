@@ -1055,6 +1055,18 @@
     "name": "행사 라이브 시작 조건",
     "keyword": "{city} 행사 라이브 스트리밍 조건",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-long-upload",
+    "name": "행사 전체 영상 15분 초과 업로드",
+    "keyword": "{city} 행사 전체 영상 업로드",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-mobile-upload",
+    "name": "행사 현장 휴대폰 업로드",
+    "keyword": "{city} 행사 영상 휴대폰 업로드",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
