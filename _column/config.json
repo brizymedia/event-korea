@@ -1067,6 +1067,18 @@
     "name": "행사 현장 휴대폰 업로드",
     "keyword": "{city} 행사 영상 휴대폰 업로드",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-channel-home-layout",
+    "name": "행사 채널 홈 탭 레이아웃",
+    "keyword": "{city} 행사 채널 홈 탭",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-key-moments",
+    "name": "행사 영상 시청 지속 주요 순간",
+    "keyword": "{city} 행사 영상 주요 순간",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
