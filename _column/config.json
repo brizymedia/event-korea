@@ -1079,6 +1079,18 @@
     "name": "행사 영상 시청 지속 주요 순간",
     "keyword": "{city} 행사 영상 주요 순간",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-video-auto-dubbing",
+    "name": "행사 영상 자동 더빙",
+    "keyword": "{city} 행사 영상 자동 더빙",
+    "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-channel-insights",
+    "name": "행사 채널 YouTube 인사이트",
+    "keyword": "{city} 행사 채널 분석",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
