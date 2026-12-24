@@ -1091,6 +1091,18 @@
     "name": "행사 채널 YouTube 인사이트",
     "keyword": "{city} 행사 채널 분석",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "event-google-form-publish",
+    "name": "행사 참가 신청서 게시·공유",
+    "keyword": "{city} 행사 참가 신청서",
+    "angle": "Google Docs 편집기 고객센터 공식"
+   },
+   {
+    "id": "event-google-form-close-limit",
+    "name": "행사 신청 마감·인원 제한",
+    "keyword": "{city} 행사 신청 마감",
+    "angle": "Google Docs 편집기 고객센터 공식"
    }
   ]
  }
