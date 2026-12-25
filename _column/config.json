@@ -1103,6 +1103,18 @@
     "name": "행사 신청 마감·인원 제한",
     "keyword": "{city} 행사 신청 마감",
     "angle": "Google Docs 편집기 고객센터 공식"
+   },
+   {
+    "id": "event-google-form-quiz",
+    "name": "행사 퀴즈 이벤트 설문지",
+    "keyword": "{city} 행사 퀴즈 이벤트",
+    "angle": "Google Docs 편집기 고객센터 공식"
+   },
+   {
+    "id": "event-google-form-question-types",
+    "name": "행사 신청서 질문 유형",
+    "keyword": "{city} 행사 신청서 질문",
+    "angle": "Google Docs 편집기 고객센터 공식"
    }
   ]
  }
