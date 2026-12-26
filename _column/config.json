@@ -1115,6 +1115,18 @@
     "name": "행사 신청서 질문 유형",
     "keyword": "{city} 행사 신청서 질문",
     "angle": "Google Docs 편집기 고객센터 공식"
+   },
+   {
+    "id": "event-google-form-branching",
+    "name": "행사 신청서 섹션 이동",
+    "keyword": "{city} 행사 신청서 섹션 이동",
+    "angle": "Google Docs 편집기 고객센터 공식"
+   },
+   {
+    "id": "event-google-form-validation",
+    "name": "행사 신청서 응답 규칙",
+    "keyword": "{city} 행사 신청서 응답 규칙",
+    "angle": "Google Docs 편집기 고객센터 공식"
    }
   ]
  }
