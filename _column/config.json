@@ -1127,6 +1127,18 @@
     "name": "행사 신청서 응답 규칙",
     "keyword": "{city} 행사 신청서 응답 규칙",
     "angle": "Google Docs 편집기 고객센터 공식"
+   },
+   {
+    "id": "event-google-form-theme",
+    "name": "행사 신청서 테마 꾸미기",
+    "keyword": "{city} 행사 신청서 테마",
+    "angle": "Google Docs 편집기 고객센터 공식"
+   },
+   {
+    "id": "event-google-form-collaborators",
+    "name": "행사 신청서 공동작업자 권한",
+    "keyword": "{city} 행사 신청서 공동작업자",
+    "angle": "Google Docs 편집기 고객센터 공식"
    }
   ]
  }
