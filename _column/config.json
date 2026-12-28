@@ -1139,6 +1139,18 @@
     "name": "행사 신청서 공동작업자 권한",
     "keyword": "{city} 행사 신청서 공동작업자",
     "angle": "Google Docs 편집기 고객센터 공식"
+   },
+   {
+    "id": "event-google-form-reuse-edit",
+    "name": "행사 신청서 질문 가져오기·수정",
+    "keyword": "{city} 행사 신청서 질문 가져오기",
+    "angle": "Google Docs 편집기 고객센터 공식"
+   },
+   {
+    "id": "event-google-form-autosave",
+    "name": "행사 신청서 자동저장",
+    "keyword": "{city} 행사 신청서 자동저장",
+    "angle": "Google Docs 편집기 고객센터 공식"
    }
   ]
  }
