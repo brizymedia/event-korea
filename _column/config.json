@@ -1151,6 +1151,18 @@
     "name": "행사 신청서 자동저장",
     "keyword": "{city} 행사 신청서 자동저장",
     "angle": "Google Docs 편집기 고객센터 공식"
+   },
+   {
+    "id": "event-google-calendar-share",
+    "name": "행사 캘린더 공유",
+    "keyword": "{city} 행사 캘린더 공유",
+    "angle": "Google Calendar 고객센터 공식"
+   },
+   {
+    "id": "event-google-calendar-invite",
+    "name": "행사 리허설 일정 초대",
+    "keyword": "{city} 행사 일정 초대",
+    "angle": "Google Calendar 고객센터 공식"
    }
   ]
  }
