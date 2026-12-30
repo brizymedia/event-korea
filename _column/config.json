@@ -1163,6 +1163,18 @@
     "name": "행사 리허설 일정 초대",
     "keyword": "{city} 행사 일정 초대",
     "angle": "Google Calendar 고객센터 공식"
+   },
+   {
+    "id": "event-google-calendar-booking",
+    "name": "행사 상담 예약 페이지",
+    "keyword": "{city} 행사 상담 예약 페이지",
+    "angle": "Google Calendar 고객센터 공식"
+   },
+   {
+    "id": "event-google-calendar-reminders",
+    "name": "행사 일정 알림",
+    "keyword": "{city} 행사 일정 알림",
+    "angle": "Google Calendar 고객센터 공식"
    }
   ]
  }
