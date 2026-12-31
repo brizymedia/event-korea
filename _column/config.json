@@ -1175,6 +1175,18 @@
     "name": "행사 일정 알림",
     "keyword": "{city} 행사 일정 알림",
     "angle": "Google Calendar 고객센터 공식"
+   },
+   {
+    "id": "event-google-calendar-recurring",
+    "name": "행사 준비 반복 일정",
+    "keyword": "{city} 행사 준비 반복 일정",
+    "angle": "Google Calendar 고객센터 공식"
+   },
+   {
+    "id": "event-google-calendar-import",
+    "name": "행사 일정 가져오기",
+    "keyword": "{city} 행사 일정 가져오기",
+    "angle": "Google Calendar 고객센터 공식"
    }
   ]
  }
