@@ -1187,6 +1187,18 @@
     "name": "행사 일정 가져오기",
     "keyword": "{city} 행사 일정 가져오기",
     "angle": "Google Calendar 고객센터 공식"
+   },
+   {
+    "id": "event-google-calendar-new-calendar",
+    "name": "행사별 캘린더 만들기",
+    "keyword": "{city} 행사별 캘린더",
+    "angle": "Google Calendar 고객센터 공식"
+   },
+   {
+    "id": "event-google-calendar-transfer",
+    "name": "행사 캘린더 소유권 이전",
+    "keyword": "{city} 행사 캘린더 소유권 이전",
+    "angle": "Google Calendar 고객센터 공식"
    }
   ]
  }
